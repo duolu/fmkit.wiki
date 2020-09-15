@@ -8,7 +8,9 @@ Just download [fmbrowser.py](https://github.com/duolu/fmkit/blob/master/code_cor
 
 	$ python3 ./fmbrowser.py
 
-Note that "fmbrowser.py" depends on "fmsignal.py", "fmutils.py", and "pyrotation.py". It also requires the place of the datasets and metadata, which is specified by "fmbrowser.conf". It is a JSON file containing a dictionary, where the keys are the parameter names, and the values are the actual parameter values. Currently, the following entries are needed.
+Note that "fmbrowser.py" depends on "fmsignal.py", "fmutils.py", and "pyrotation.py". 
+
+It also requires the place of the datasets and metadata, which is specified by the file "[fmbrowser.conf](https://github.com/duolu/fmkit/blob/master/code_core/fmbrowser.conf)" in the same folder as "fmbrowser.py". It is a JSON file containing a dictionary, where the keys are the parameter names, and the values are the actual parameter values. Currently, the following entries are needed.
 
 * "data_folder" - the directory of the dataset folder, e.g., "../data_word210".
 * "meta_folder" - the directory of the metadata, e.g., "../meta".
@@ -27,3 +29,4 @@ A typical directory configuration is shown as follows.
         * glove_word210_en_raw_csv/    ---> Data from writing English (en) using the glove device.
         * leap_word210_en_raw_csv/     ---> Data from writing English (en) using the Leap Motion device.
 
+Once the code and the data are in the proper place, just run the Python modules under the code folder.
