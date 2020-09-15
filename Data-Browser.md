@@ -18,12 +18,12 @@ Note that "fmbrowser.py" depends on "fmsignal.py", "fmutils.py", and "pyrotation
 
 A typical directory configuration is shown as follows.
 
-* fmkit_workspace/
-    ** code_core/    ---> Here is the code, including "fmbrowser.py".
-    ** meta          ---> Here is the metadata, i.e., [this](https://github.com/duolu/fmkit/tree/master/meta) folder.
-    ** data_word210  ---> Here is the dataset folder, e.g., datasets downloaded from [here](https://drive.google.com/drive/folders/1RXj0t8NMYt_Jr5lW-BIeAIxw4aX5VshV?usp=sharing).
-        *** glove_word210_cn_raw_csv/    ---> Data from the "word210" dataset of writing Chinese (cn) using the glove device in CSV format.
-        *** glove_word210_cn_raw_binary/ ---> Same data as the previous folder but in NumPy ".npy" binary format.
-        *** glove_word210_en_raw_csv/    ---> Data from the "word210" dataset of writing English (en) using the glove device.
-        *** leap_word210_en_raw_csv/     ---> Data from the "word210" dataset of writing English (en) using the Leap Motion device.
+> fmkit_workspace/
+    >> code_core/    ---> Here is the code, including "fmbrowser.py".
+    >> meta          ---> Here is the metadata, i.e., [this](https://github.com/duolu/fmkit/tree/master/meta) folder.
+    >> data_word210  ---> Here is the dataset folder, e.g., datasets downloaded from [here](https://drive.google.com/drive/folders/1RXj0t8NMYt_Jr5lW-BIeAIxw4aX5VshV?usp=sharing).
+        >>> glove_word210_cn_raw_csv/    ---> Data from the "word210" dataset of writing Chinese (cn) using the glove device in CSV format.
+        >>> glove_word210_cn_raw_binary/ ---> Same data as the previous folder but in NumPy ".npy" binary format.
+        >>> glove_word210_en_raw_csv/    ---> Data from the "word210" dataset of writing English (en) using the glove device.
+        >>> leap_word210_en_raw_csv/     ---> Data from the "word210" dataset of writing English (en) using the Leap Motion device.
 
