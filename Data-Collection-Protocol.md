@@ -2,7 +2,7 @@ Here is the detailed procedure for the Leap Motion controller. The data collecti
 
 The procedure for the data glove is similar. Only one Linux console terminal is needed for the actual data collection program. Different from the Leap Motion controller where the user must write within the field of view of the sensor, the data glove does not have such constraints. The user can just start moving after the data collection program starts to collect data. When the user finishes writing, the data collection program can be stopped in the same way as that for the Leap Motion controller.
 
-![data collection procedure illustration.](pics/procedure.png)
+![data collection procedure illustration.](https://github.com/duolu/fmkit/blob/master/pics/procedure.png)
 
 The captured handwriting signal is individually named. For the ID string, it is "id_id_xx.txt", where "xx" the sequence number of the repetition. For example, if the ID string is "duolu", the file is named as "duolu_duolu_01.txt" for the first repetition. For the passcode, similarly, it is "id_passcode_xx.txt". For example, if the ID string is "duolu" and the passcode is "fmcode", the file name is "duolu_fmcode_01.txt". In this way, we can immediately know which user writes what content from the file name while debugging code and tuning trained models. If the user chooses to write in Chinese, pinyin is used in the file name to indicate the content.
 
